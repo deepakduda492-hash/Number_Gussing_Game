@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-card">
+        <div class="brand">
+          <h1>Number Guessing Game</h1>
+          <p class="subtitle">Pick a number between 1 and 100</p>
+        </div>
+
+        <div class="controls">
+          <label for="guess" class="sr-only">Enter your guess</label>
+          <input type="number" id="guess" min="1" max="100" placeholder="1 - 100" />
+          <button id="submit">Guess</button>
+        </div>
+
+        <div class="status">
+          <p id="hint" class="hint"></p>
+          <p id="attempts" class="attempts"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
